@@ -1,0 +1,7 @@
+--SQLQuery4-ALTER Students.sql
+USE PD_411_SQL;
+GO
+
+ALTER TABLE			Students
+--ALTER COLUMN		student_id	INT PRIMARY KEY IDNTITY(1,1);
+DROP COLUMN student_id;
